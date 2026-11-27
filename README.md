@@ -24,6 +24,7 @@ I enjoy turning complex business workflows into clean, maintainable software, an
 
 - 💼 **Software Engineer** with 4+ years of full-stack experience
 - 🔭 Currently building **multi-tenant SaaS & ERP platforms** with Next.js, TypeScript and Prisma
+- ⚙️ Comfortable owning deployments — **VPS management, Docker and CI/CD**
 - 🧠 Exploring **Machine Learning** and AI-powered product features
 - 🎓 B.Sc. in Computer Science & Engineering — **IUBAT**
 - 🤝 Open to **Senior Full-Stack Developer** opportunities (React.js · Next.js · Node.js · Express.js)
@@ -48,6 +49,12 @@ I enjoy turning complex business workflows into clean, maintainable software, an
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb" alt="Backend" />
 </p>
+
+**DevOps & Deployment**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,nginx,docker,githubactions" alt="DevOps" />
+</p>
+<sub>VPS setup & maintenance · Dockerized deployments · CI/CD pipelines</sub>
 
 **Tools & Platforms**
 <p>
