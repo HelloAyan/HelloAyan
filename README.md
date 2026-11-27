@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Ayan Ahmed Rabbi 👋</h1>
-<h3 align="center">Senior Software Engineer · Full-Stack Developer</h3>
+<h3 align="center">Software Engineer · Full-Stack Developer</h3>
 
 <p align="center">
   <a href="https://github.com/HelloAyan">
@@ -18,11 +18,11 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Senior Software Engineer at Viser X Limited** with 4+ years of experience designing, building and shipping production web applications end to end — from database schema and REST APIs to pixel-accurate, design-system-driven frontends.
+I'm a **Software Engineer** with 4+ years of experience designing, building and shipping production web applications end to end — from database schema and REST APIs to pixel-accurate, design-system-driven frontends.
 
 I enjoy turning complex business workflows into clean, maintainable software, and I care about the things that keep a product healthy long after launch: clear architecture, type safety, and code that the next engineer can read.
 
-- 🏢 Senior Software Engineer @ **Viser X Limited**
+- 💼 **Software Engineer** with 4+ years of full-stack experience
 - 🔭 Currently building **multi-tenant SaaS & ERP platforms** with Next.js, TypeScript and Prisma
 - 🧠 Exploring **Machine Learning** and AI-powered product features
 - 🎓 B.Sc. in Computer Science & Engineering — **IUBAT**
@@ -76,13 +76,6 @@ I enjoy turning complex business workflows into clean, maintainable software, an
 
 ---
 
-## 💼 Experience
-
-- **Viser X Limited** — Senior Software Engineer · *Present*
-- **Zaman IT** — Software Engineer
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -99,9 +92,8 @@ I enjoy turning complex business workflows into clean, maintainable software, an
 ## 📫 Let's Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/HelloAyan"><img src="https://img.shields.io/badge/GitHub-HelloAyan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:helloayan171@gmail.com"><img src="https://img.shields.io/badge/Gmail-helloayan171%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 <p align="center"><i>Always happy to talk about SaaS architecture, full-stack engineering, or a role where I can make an impact.</i></p>
